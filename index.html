@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Population Density Calculator</title>
+<style>
+body { font-family: Arial; background: #f0f2f5; text-align: center; padding: 20px; }
+.box { background: white; max-width: 400px; margin: auto; padding: 25px; border-radius: 15px; box-shadow: 0 0 15px #ccc; }
+input { width: 90%; padding: 10px; margin: 8px; border-radius: 8px; border: 1px solid #ccc; }
+button { background: #007bff; color: white; padding: 12px 25px; border: none; border-radius: 8px; font-size: 16px; cursor: pointer; }
+#result { margin-top: 20px; font-size: 18px; font-weight: bold; color: green; }
+</style>
+</head>
+<body>
+<div class="box">
+<h2>Population Density Calculator</h2>
+<p>Enter your City Details</p>
+<input type="text" id="city" placeholder="Enter your city - ex: Khalilabad"><br>
+<input type="number" id="pop" placeholder="Population - ex: 50000"><br>
+<input type="number" id="area" placeholder="Area in sq/km - ex: 25"><br>
+<button onclick="calculate()">Calculate Density</button>
+<div id="result"></div>
+<p style="font-size:12px; color:grey;">Made by Priyesh</p>
+</div>
+<script>
+function calculate(){
+  let city = document.getElementById("city").value;
+  let pop = document.getElementById("pop").value;
+  let area = document.getElementById("area").value;
+  if(city=="" || pop=="" || area==""){
+    document.getElementById("result").innerHTML = "Please fill all fields";
+    return;
+  }
+  let density = Math.round(pop / area);
+  document.getElementById("result").innerHTML = "Population Density of " + city + " is " + density + " per sq/km";
+}
+</script>
+</body>
+</html>
