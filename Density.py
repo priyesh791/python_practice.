@@ -8,4 +8,4 @@ print("\nPopulation Density")
 print("City:",city)
 print("Population:",population)
 print("Area:",area)
-print("Population Density of ",city,"has",round(Density)) # round esliye use huwa ki big number jo point ata hai o na aaye 
+print("Population Density of ",city,"has",round(Density)) 
